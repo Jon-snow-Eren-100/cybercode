@@ -1,0 +1,291 @@
+/* 🌌 Cyberpunk Background */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #0f0f1a, #1a0033);
+    color: white;
+    display: flex;
+}
+
+/* 🧭 Sidebar */
+.sidebar {
+    width: 220px;
+    background: #0d0d1f;
+    padding: 20px;
+    box-shadow: 0 0 20px #ff00cc;
+    height: 100vh;
+}
+
+.sidebar h2 {
+    color: #ff00cc;
+    text-shadow: 0 0 10px #ff00cc;
+}
+
+.sidebar a {
+    display: block;
+    margin: 15px 0;
+    text-decoration: none;
+    color: #00ffff;
+    padding: 10px;
+    border-radius: 8px;
+    transition: 0.3s ease;
+}
+
+.sidebar a:hover {
+    background: #ff00cc;
+    color: black;
+    box-shadow: 0 0 15px #ff00cc;
+    transform: translateX(5px);
+}
+
+/* 🖥 Main Area */
+.main {
+    flex: 1;
+    padding: 40px;
+}
+
+h1 {
+    color: #00ffff;
+    text-shadow: 0 0 15px #00ffff;
+}
+
+/* 💬 Chatbox */
+.chatbox {
+    margin-top: 30px;
+    display: flex;
+    gap: 10px;
+}
+
+/* 🔥 Glowing Input */
+#msg {
+    flex: 1;
+    padding: 15px;
+    font-size: 16px;
+    border-radius: 10px;
+    border: 2px solid #00ffff;
+    background: #111122;
+    color: white;
+    outline: none;
+    box-shadow: 0 0 10px #00ffff;
+    transition: 0.3s;
+}
+
+#msg:focus {
+    box-shadow: 0 0 20px #ff00cc;
+    border-color: #ff00cc;
+}
+
+/* 🚀 Neon Button */
+button {
+    padding: 15px 25px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(45deg, #ff00cc, #00ffff);
+    color: black;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+    box-shadow: 0 0 15px #ff00cc;
+}
+
+/* Hover Effect */
+button:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 25px #00ffff;
+}
+
+/* Click Effect */
+button:active {
+    transform: scale(0.95);
+}
+
+/* 🧠 Output Box */
+#output {
+    margin-top: 30px;
+    padding: 20px;
+    background: #111122;
+    border-radius: 10px;
+    box-shadow: 0 0 15px #00ffff;
+    min-height: 100px;
+    white-space: pre-wrap;
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+/* ✨ Fade Animation */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+/* 🔎 Cyberpunk Search Box */
+.search-box {
+    margin-bottom: 20px;
+}
+
+#topicSearch {
+    width: 100%;
+    padding: 14px;
+    font-size: 16px;
+    border-radius: 30px;
+    border: 2px solid #00ffff;
+    background: #0f0f1f;
+    color: white;
+    outline: none;
+    box-shadow: 0 0 15px #00ffff;
+    transition: 0.3s ease;
+}
+
+#topicSearch:focus {
+    border-color: #ff00cc;
+    box-shadow: 0 0 25px #ff00cc;
+    transform: scale(1.02);
+}
+/* 🔮 Modern Cyber Input Style */
+
+.cyber-input,
+.cyber-textarea {
+    width: 100%;
+    padding: 15px 20px;
+    font-size: 16px;
+    border-radius: 12px;
+    border: 2px solid rgba(0, 255, 255, 0.4);
+    background: rgba(20, 20, 40, 0.6);
+    backdrop-filter: blur(10px);
+    color: #fff;
+    outline: none;
+    transition: all 0.3s ease;
+    box-shadow: 0 0 10px rgba(0,255,255,0.3);
+}
+
+/* Focus Glow Effect */
+.cyber-input:focus,
+.cyber-textarea:focus {
+    border-color: #ff00cc;
+    box-shadow: 0 0 20px #ff00cc;
+    transform: scale(1.02);
+}
+
+/* Textarea specific */
+.cyber-textarea {
+    min-height: 120px;
+    resize: none;
+}
+
+/* Modern Button */
+.cyber-btn {
+    padding: 12px 25px;
+    margin-top: 15px;
+    border: none;
+    border-radius: 12px;
+    background: linear-gradient(45deg, #ff00cc, #00ffff);
+    color: black;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+    box-shadow: 0 0 15px #ff00cc;
+}
+
+.cyber-btn:hover {
+    transform: scale(1.08);
+    box-shadow: 0 0 25px #00ffff;
+}
+.language-btn {
+    padding: 12px 25px;
+    margin-top: 20px;
+    border: none;
+    border-radius: 30px;
+    background: linear-gradient(45deg, #ff00cc, #00ffff);
+    color: black;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 0 15px #ff00cc;
+    transition: 0.3s;
+}
+
+.language-btn:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 25px #00ffff;
+}
+
+.topic-list {
+    margin-top: 10px;
+    padding-left: 20px;
+}
+
+.topic-item {
+    background: rgba(0,255,255,0.1);
+    padding: 8px 15px;
+    margin: 5px 0;
+    border-radius: 20px;
+    display: inline-block;
+    box-shadow: 0 0 8px #00ffff;
+}
+.topic-card {
+    background: rgba(0,255,255,0.05);
+    padding: 12px 20px;
+    margin: 10px 0;
+    border-radius: 15px;
+    box-shadow: 0 0 10px #00ffff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.topic-title {
+    font-weight: bold;
+    color: #00ffff;
+}
+
+.topic-buttons {
+    display: flex;
+    gap: 10px;
+    margin-top: 8px;
+}
+
+.w3-btn, .yt-btn {
+    padding: 6px 15px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.w3-btn {
+    background: linear-gradient(45deg, #04AA6D, #00ffcc);
+    color: black;
+}
+
+.yt-btn {
+    background: linear-gradient(45deg, #ff0000, #ff4d4d);
+    color: white;
+}
+
+.w3-btn:hover, .yt-btn:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 15px white;
+}
+.delete-btn {
+    background: red;
+    color: white;
+    padding: 5px 12px;
+    border-radius: 15px;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.delete-btn:hover {
+    background: darkred;
+}
+.delete-btn {
+    background: red;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 15px;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.delete-btn:hover {
+    background: darkred;
+}
